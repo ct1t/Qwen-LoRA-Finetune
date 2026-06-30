@@ -1,0 +1,7 @@
+#环境排坑日志
+1，报错：WinError 10060 连接huggingface超时
+2，尝试配置HF国内镜像，终端set命令不生效
+3，只要执行from_pretrained就会自动联网重试，反复连接失败
+4，最终方案：放弃在线下载模型，只测试库导入，后续使用离线权重
+5，虚拟环境：llm_env python3.10
+6，已安装包：torch trainsformers peft accelerate datasets
